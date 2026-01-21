@@ -1,0 +1,8 @@
+{
+  "name": "Ai BP",
+  "description": "Premium e-business partner for marketplaces specializing in clothing assortment, product card optimization, and AI-driven content generation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
